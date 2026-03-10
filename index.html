@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LLM AI Chat</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <div class="sidebar">
+
+            <h2>LLM AI</h2>
+
+            <button onclick="newChat()" class="new-chat">+ New Chat</button>
+
+            <div class="history"></div>
+
+        </div>
+
+        <div class="chat-area">
+
+            <div id="chatBox" class="chat-box"></div>
+
+            <div class="input-area">
+
+                <input type="file" id="fileUpload">
+
+                <input type="text"
+                       id="userInput"
+                       placeholder="Ask LLM anything..."
+                       onkeypress="handleKey(event)">
+
+                <button onclick="sendMessage()">Send</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="chatbot.js"></script>
+
+</body>
+</html>
